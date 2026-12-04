@@ -5,13 +5,12 @@ profile:
   # Local or hosted picture path
   picture: assets/img/nicodemo.jpg
   contact:
-    address_one: Tlatelolco, Cuauhtémoc, CDMX
+    address_one: CDMX
     address_two:
     phone:  # Replace with your phone if desired
   email: nicozv13@gmail.com
   description: >
-    I'm an Odoo Solution Architect and Project Director at niidus. I lead end-to-end Odoo ERP implementations and design custom modules and integrations that support day-to-day operations.
-    My work combines solution architecture, full-stack development, Odoo.sh and Docker deployments, and AI-assisted engineering.
+    I’m the CTO at niidus, where I design Odoo solutions and lead ERP implementation projects. I combine project direction with hands-on development, building custom modules, integrations, and automations that support day-to-day operations.
 
 # Social section
 social:
