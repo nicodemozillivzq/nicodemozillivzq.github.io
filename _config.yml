@@ -10,11 +10,8 @@ profile:
     phone:  # Replace with your phone if desired
   email: nicozv13@gmail.com
   description: >
-    I'm a Computer Systems Engineer specializing in web engineering, full-stack development, and Odoo implementations.
-    Currently working as a Senior Software Development and Projects Consultant, leading an IT area while mentoring junior developers
-    and orchestrating end-to-end deployments (Docker, Odoo SH). I have a strong background in agile and hybrid methodologies (Scrum-PMI),
-    and I'm interested in continuous improvement, DevOps practices, and the ethical development of Artificial Intelligence.
-    My goal is to contribute my expertise to drive technical innovation and deliver impactful software solutions.
+    I'm an Odoo Solution Architect and Project Director at niidus. I lead end-to-end Odoo ERP implementations and design custom modules and integrations that support day-to-day operations.
+    My work combines solution architecture, full-stack development, Odoo.sh and Docker deployments, and AI-assisted engineering.
 
 # Social section
 social:
@@ -30,7 +27,7 @@ experience:
     position: Senior Software Development and Projects Consultant
     company: ibsolutions GROUP
     from: December 2023
-    to: present
+    to: October 17, 2025
     description: >
       - Lead the IT area, coordinating teams and mentoring junior developers.
       - Manage end-to-end Odoo ERP implementations, customizing modules (Contabilidad, Gastos, RRHH, etc.).
